@@ -25,6 +25,31 @@
                 placeholder="Enter a GitHub username..."
                 autocomplete="off"
             >
+            <button id="Search-btn">Search</button>
+        </div>
+        <div id="profile-container" class = "hidden">
+            <div class="profile-header">
+                <img src="" alt="Profile avater" id="avatar">
+                <div class="profile-info">
+                    <h2 id="name"></h2>
+                    <p id="username"></p>
+                    <p id="bio"></p>
+                    <div class="location-date">
+                        <p>
+                            <i class="fas fa-map-maker-alt"></i>
+                            <span id="location">Not specified </span>
+                        </p>
+                         <p>
+                            <i class="fas fa-calender-alt"></i>
+                            joined
+                            <span id="joined-date"></span>
+                        </p>
+                    </div>
+                    <a id="profile-link" target="_blank" class="btn">
+                        View Profile
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 
